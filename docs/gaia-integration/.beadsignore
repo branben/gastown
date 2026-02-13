@@ -1,0 +1,25 @@
+# GAIA .beadsignore - Path integrity exclusion patterns
+
+# Private Symbolic Namespace
+/.gaia_private/
+/private/
+/experimental/
+
+# Secrets and credentials
+/.env
+/.env.*
+/*.key
+/*.pem
+/*.crt
+/*.cer
+/*.p12
+/*.pfx
+/*.asc
+/id_*
+/.ssh/
+/.aws/
+
+# Build artifacts
+/node_modules/
+/dist/
+/build/
